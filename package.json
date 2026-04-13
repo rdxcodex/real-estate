@@ -3,11 +3,18 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+
+  "homepage": "https://rdxcodex.github.io/real-estate",
+
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
+
   "dependencies": {
     "clsx": "2.1.1",
     "framer-motion": "^12.38.0",
@@ -16,6 +23,7 @@
     "react-intersection-observer": "^10.0.3",
     "tailwind-merge": "3.4.0"
   },
+
   "devDependencies": {
     "@tailwindcss/vite": "4.1.17",
     "@types/node": "22.19.17",
@@ -25,6 +33,7 @@
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
     "vite": "7.2.4",
-    "vite-plugin-singlefile": "2.3.0"
+    "vite-plugin-singlefile": "2.3.0",
+    "gh-pages": "^6.1.1"
   }
 }
